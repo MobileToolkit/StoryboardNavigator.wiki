@@ -10,7 +10,7 @@ To create a segue to a specific ViewController in a separate storyboard file you
  * create a **Custom** segue from whatever object to the newly created ViewController
    * if you want the push transition then set **Segue Class** to **SNVPushStoryboardSegue**
    * if you want the present modally transition then set **Segue Class** to **SNVPresentModallyStoryboardSegue**
-   * set the **Identifier** to conform to the following format: **{VIEW_CONTROLLER_STORYBOARD_ID}@{STORYBOARD_NAME}**, e.g. *LoginVC@Account*
+   * set the **Identifier** to conform to the following format: **{VIEW_CONTROLLER_STORYBOARD_ID}@{STORYBOARD_NAME}**
 
    ![](http://mobiletoolkit.org/assets/storyboard-segue-identifier.png)
 
@@ -18,6 +18,6 @@ To create a segue to a specific ViewController in a separate storyboard file you
 
    ![](http://mobiletoolkit.org/assets/storyboard-initial-view-controller.png)
 
-   then set the segue **Identifier** with just the storyboard name, e.g. *Account*
+   then set the segue **Identifier** with just the storyboard name
 
    ![](http://mobiletoolkit.org/assets/storyboard-segue-identifier-initial-view-controller.png)
