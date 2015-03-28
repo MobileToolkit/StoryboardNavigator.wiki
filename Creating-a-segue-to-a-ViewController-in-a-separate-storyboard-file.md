@@ -20,3 +20,4 @@ To create a segue to a specific ViewController in a separate storyboard file you
 
    then set the segue **Identifier** with just the storyboard name, e.g. *Account*
 
+   ![](http://mobiletoolkit.org/assets/storyboard-segue-identifier-initial-view-controller.png)
