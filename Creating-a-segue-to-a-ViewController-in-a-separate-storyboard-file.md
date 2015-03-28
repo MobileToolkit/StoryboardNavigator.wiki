@@ -12,8 +12,11 @@ To create a segue to a specific ViewController in a separate storyboard file you
    * if you want the present modally transition then set **Segue Class** to **SNVPresentModallyStoryboardSegue**
    * set the **Identifier** to conform to the following format: **{VIEW_CONTROLLER_STORYBOARD_ID}@{STORYBOARD_NAME}**, e.g. *LoginVC@Account*
 
-   ![](http://mobiletoolkit.org/assets/storyboard-view-controller-id.png)
+   ![](http://mobiletoolkit.org/assets/storyboard-segue-identifier.png)
 
-   * if you'd like to point an initial view controller then set the **Identifier** with just the storyboard name, e.g. *Account*
+   * you can also create a segue to an initial view controller 
 
    ![](http://mobiletoolkit.org/assets/storyboard-initial-view-controller.png)
+
+   then set the segue **Identifier** with just the storyboard name, e.g. *Account*
+
